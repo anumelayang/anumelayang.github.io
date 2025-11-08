@@ -1,0 +1,44 @@
+/* Light Theme */
+:root {
+    --primary-color: #007bff;
+    --secondary-color: #6c757d;
+    --success-color: #28a745;
+    --danger-color: #dc3545;
+    --warning-color: #ffc107;
+    --light-color: #ffffff;
+    --dark-color: #343a40;
+    --bg-color: #f8f9fa;
+    --text-color: #212529;
+    --border-color: #dee2e6;
+    --navbar-text-color: #212529;
+    --navbar-hover-color: rgba(33, 37, 41, 0.8);
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.navbar {
+    background-color: var(--light-color);
+    color: var(--text-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.btn {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.btn-success {
+    background-color: var(--success-color);
+}
+
+.btn-danger {
+    background-color: var(--danger-color);
+}
+
+.saving-item {
+    background-color: white;
+    border: 1px solid var(--border-color);
+}

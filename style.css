@@ -1,0 +1,522 @@
+/* Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: var(--bg-color, #f8f9fa);
+    color: var(--text-color, #212529);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Bootstrap Theme Overrides */
+.navbar {
+    background-color: var(--primary-color, #007bff) !important;
+    border: none;
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link {
+    color: var(--navbar-text-color, #ffffff) !important;
+}
+
+.navbar .nav-link:hover {
+    color: var(--navbar-hover-color, rgba(255, 255, 255, 0.8)) !important;
+}
+
+.btn-primary {
+    background-color: var(--primary-color, #007bff) !important;
+    border-color: var(--primary-color, #007bff) !important;
+}
+
+.btn-success {
+    background-color: var(--success-color, #28a745) !important;
+    border-color: var(--success-color, #28a745) !important;
+}
+
+.btn-danger {
+    background-color: var(--danger-color, #dc3545) !important;
+    border-color: var(--danger-color, #dc3545) !important;
+}
+
+.btn-secondary {
+    background-color: var(--secondary-color, #6c757d) !important;
+    border-color: var(--secondary-color, #6c757d) !important;
+}
+
+.card {
+    background-color: var(--bg-color, #ffffff) !important;
+    color: var(--text-color, #212529) !important;
+    border-color: var(--border-color, #dee2e6) !important;
+}
+
+.table {
+    color: var(--text-color, #212529) !important;
+}
+
+.table thead th {
+    background-color: var(--light-color, #f8f9fa) !important;
+    color: var(--text-color, #212529) !important;
+    border-color: var(--border-color, #dee2e6) !important;
+}
+
+.table tbody td {
+    border-color: var(--border-color, #dee2e6) !important;
+}
+
+.form-control {
+    background-color: var(--bg-color, #ffffff) !important;
+    color: var(--text-color, #212529) !important;
+    border-color: var(--border-color, #dee2e6) !important;
+}
+
+.form-control:focus {
+    border-color: var(--primary-color, #007bff) !important;
+    box-shadow: 0 0 0 0.2rem rgba(var(--primary-color-rgb, 0, 123, 255), 0.25) !important;
+}
+
+.alert {
+    background-color: var(--success-color, #28a745) !important;
+    color: white !important;
+    border-color: var(--success-color, #28a745) !important;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.navbar {
+    background-color: var(--primary-color, #007bff);
+    color: white;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.navbar h1 {
+    font-size: 1.5rem;
+}
+
+.nav-links {
+    display: flex;
+    gap: 15px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.nav-links a:hover {
+    background-color: rgba(255,255,255,0.1);
+}
+
+/* Forms */
+.form-container, .login-container, .profile-container {
+    max-width: 500px;
+    margin: 2rem auto;
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+input, select, button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid var(--border-color, #dee2e6);
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+button {
+    background-color: var(--primary-color, #007bff);
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.btn-small {
+    padding: 5px 10px;
+    font-size: 14px;
+}
+
+.btn-secondary {
+    background-color: var(--secondary-color, #6c757d);
+    color: white;
+}
+
+.btn-success {
+    background-color: var(--success-color, #28a745);
+}
+
+.btn-danger {
+    background-color: var(--danger-color, #dc3545);
+}
+
+/* Tabs */
+.tabs {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.tab-button {
+    flex: 1;
+    padding: 10px;
+    background: none;
+    border: 1px solid var(--border-color, #dee2e6);
+    cursor: pointer;
+    border-radius: 4px 4px 0 0;
+}
+
+.tab-button.active {
+    background-color: var(--primary-color, #007bff);
+    color: white;
+}
+
+/* Dashboard */
+.dashboard {
+    margin-top: 2rem;
+}
+
+.savings-section {
+    margin-bottom: 2rem;
+}
+
+.savings-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.saving-item {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    border-left: 4px solid var(--primary-color, #007bff);
+    transition: transform 0.2s;
+}
+
+.saving-item:hover {
+    transform: translateY(-2px);
+}
+
+.saving-item.shared {
+    border-left-color: var(--warning-color, #ffc107);
+}
+
+.saving-item h4 {
+    margin-bottom: 10px;
+    color: var(--text-color, #212529);
+}
+
+.saving-item p {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--success-color, #28a745);
+}
+
+/* Manage Savings */
+.manage-container {
+    max-width: 800px;
+    margin: 2rem auto;
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.balance {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--success-color, #28a745);
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.transaction-forms {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 2rem;
+}
+
+.transaction-form {
+    background: var(--light-color, #f8f9fa);
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.transactions {
+    margin-top: 2rem;
+}
+
+.transaction-item {
+    display: grid;
+    grid-template-columns: 1fr 1fr 2fr 1fr;
+    gap: 10px;
+    padding: 10px;
+    border-bottom: 1px solid var(--border-color, #dee2e6);
+    align-items: center;
+}
+
+.transaction-item.deposit {
+    background-color: rgba(40, 167, 69, 0.1);
+}
+
+.transaction-item.withdraw {
+    background-color: rgba(220, 53, 69, 0.1);
+}
+
+/* Messages */
+.message {
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.message {
+    background-color: var(--success-color, #28a745);
+    color: white;
+}
+
+/* iOS Safari specific fixes */
+@supports (-webkit-touch-callout: none) {
+    /* iOS Safari specific styles */
+    input, select, textarea, button {
+        font-size: 16px !important; /* Prevent zoom on focus */
+        -webkit-appearance: none;
+        border-radius: 4px;
+    }
+
+    /* Fix for iOS Safari input styling */
+    .form-control {
+        -webkit-appearance: none;
+        -webkit-border-radius: 4px;
+        background-clip: padding-box;
+    }
+
+    /* Fix for iOS Safari button styling */
+    .btn {
+        -webkit-appearance: none;
+        border-radius: 4px;
+    }
+
+    /* Fix for iOS Safari navbar */
+    .navbar {
+        -webkit-transform: translate3d(0, 0, 0);
+    }
+
+    /* Fix for iOS Safari scrolling */
+    body {
+        -webkit-overflow-scrolling: touch;
+        overflow-scrolling: touch;
+    }
+
+    /* Fix for iOS Safari modal/overlay issues */
+    .modal {
+        -webkit-transform: translate3d(0, 0, 0);
+    }
+}
+
+/* iPhone specific viewport fixes */
+@media screen and (max-device-width: 896px) {
+    /* iPhone XR, 11, 12, 13, 14 series */
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .card {
+        margin-bottom: 15px;
+    }
+
+    /* Ensure buttons are touch-friendly */
+    .btn {
+        min-height: 44px;
+        padding: 12px 16px;
+        font-size: 16px;
+    }
+
+    /* Fix for small screens */
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+
+    .nav-link {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+
+    /* Progress bars on mobile */
+    .progress {
+        height: 12px !important;
+    }
+
+    /* Table responsiveness */
+    .table-responsive {
+        font-size: 14px;
+    }
+
+    .table td, .table th {
+        padding: 8px 4px;
+        white-space: nowrap;
+    }
+}
+
+/* iPhone 13 specific (390x844) */
+@media screen and (device-width: 390px) and (device-height: 844px) {
+    /* Specific optimizations for iPhone 13 */
+    body {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .container {
+        max-width: 100%;
+        padding: 10px;
+    }
+
+    /* Ensure cards fit nicely */
+    .col-md-6 {
+        padding-left: 5px;
+        padding-right: 5px;
+    }
+
+    /* Form inputs */
+    .form-control {
+        padding: 12px 16px;
+        font-size: 16px;
+    }
+
+    /* Modal dialogs */
+    .modal-dialog {
+        margin: 10px;
+    }
+}
+
+/* General responsive design */
+@media (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav-links {
+        justify-content: center;
+    }
+
+    .savings-list {
+        grid-template-columns: 1fr;
+    }
+
+    .transaction-forms {
+        grid-template-columns: 1fr;
+    }
+
+    .transaction-item {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+
+    .transaction-item span {
+        font-size: 14px;
+    }
+
+    input, select, button {
+        font-size: 16px; /* Prevent zoom on iOS */
+    }
+}
+
+@media (max-width: 480px) {
+    .form-container, .login-container, .profile-container {
+        margin: 1rem auto;
+        padding: 1rem;
+    }
+
+    .manage-container {
+        margin: 1rem auto;
+        padding: 1rem;
+    }
+
+    .saving-item {
+        padding: 15px;
+    }
+
+    /* Additional mobile optimizations */
+    .card-body {
+        padding: 15px;
+    }
+
+    .table {
+        font-size: 12px;
+    }
+
+    .btn-sm {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+}
+
+/* Touch-friendly interactions */
+@media (hover: none) and (pointer: coarse) {
+    /* Touch devices */
+    .btn {
+        min-height: 44px;
+        min-width: 44px;
+    }
+
+    .nav-link {
+        padding: 12px 16px;
+    }
+
+    /* Prevent text selection on buttons */
+    .btn, .nav-link {
+        -webkit-user-select: none;
+        -moz-user-select: none;
+        -ms-user-select: none;
+        user-select: none;
+    }
+}
+
+/* High DPI displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    /* Retina display optimizations */
+    body {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+}

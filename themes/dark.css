@@ -1,0 +1,48 @@
+/* Dark Theme */
+:root {
+    --primary-color: #007bff;
+    --secondary-color: #6c757d;
+    --success-color: #28a745;
+    --danger-color: #dc3545;
+    --warning-color: #ffc107;
+    --light-color: #f8f9fa;
+    --dark-color: #343a40;
+    --bg-color: #212529;
+    --text-color: #ffffff;
+    --border-color: #495057;
+    --navbar-text-color: #ffffff;
+    --navbar-hover-color: rgba(255, 255, 255, 0.8);
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.navbar {
+    background-color: var(--dark-color);
+    color: white;
+}
+
+.btn {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.btn-success {
+    background-color: var(--success-color);
+}
+
+.btn-danger {
+    background-color: var(--danger-color);
+}
+
+.saving-item {
+    background-color: #495057;
+    border-color: var(--border-color);
+}
+
+.transaction-item {
+    background-color: #495057;
+    border-color: var(--border-color);
+}

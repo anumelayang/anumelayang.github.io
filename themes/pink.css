@@ -1,0 +1,43 @@
+/* Pink Theme */
+:root {
+    --primary-color: #e91e63;
+    --secondary-color: #6c757d;
+    --success-color: #4caf50;
+    --danger-color: #f44336;
+    --warning-color: #ff9800;
+    --light-color: #fce4ec;
+    --dark-color: #ad1457;
+    --bg-color: #fdf2f8;
+    --text-color: #212529;
+    --border-color: #f8bbd9;
+    --navbar-text-color: #ffffff;
+    --navbar-hover-color: rgba(255, 255, 255, 0.8);
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.navbar {
+    background-color: var(--dark-color);
+    color: white;
+}
+
+.btn {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.btn-success {
+    background-color: var(--success-color);
+}
+
+.btn-danger {
+    background-color: var(--danger-color);
+}
+
+.saving-item {
+    background-color: var(--light-color);
+    border-color: var(--border-color);
+}
